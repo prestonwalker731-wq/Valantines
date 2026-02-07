@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        #no-button {
+            margin-top: 20px;
+            transition: transform 0.2s;
+        }
+        #no-button:hover {
+            transform: translate(20px, 20px);
+        }
+    </style>
+</head>
+<body>
+    <h1>Will you be my Valentine?</h1>
+    <button id="yes-button" onclick="alert('Yay! 💖')">Yes</button>
+    <button id="no-button">No</button>
+
+    <script>
+        // Make the "No" button run away when hovered over
+        document.getElementById('no-button').addEventListener('mouseover', function() {
+            let x = Math.random() * 200 - 100; // Random x offset
+            let y = Math.random() * 200 - 100; // Random y offset
+            this.style.transform = `translate(${x}px, ${y}px)`;
+        });
+    </script>
+</body>
+</html>
